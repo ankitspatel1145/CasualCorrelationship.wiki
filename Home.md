@@ -10,7 +10,6 @@ People often confuse correlation and causation when looking at data sets.
 The purpose of this site is to show people that you can correlate any 2 data sets, even if they have no relationship. The app will generate a graph/chart based on 2 random datasets. The user can select different categories for each dataset and style of chart/graph
 ## MVP
 * User will be able to click a button to randomly generate a relationship graph
-* User can choose categories for each data set
 * User can choose the style in which the data is displayed
 * User can interact with the data on the graph and click for a source
 ## Design
@@ -18,7 +17,7 @@ The purpose of this site is to show people that you can correlate any 2 data set
 
 ![Main page](https://i.imgur.com/TZHztVM.png)
 
-The site will be a simple 1 page layout with a nav bar on top that controls the data shown. It will have a random button and categories to choose from. 
+The site will be a simple 1 page layout with a nav bar on top that controls the data shown. It will have a random button to generate a random set of graphs. 
 Below that will be the chart that will be created based on the input. There will be different styles of charts available.
 
 
