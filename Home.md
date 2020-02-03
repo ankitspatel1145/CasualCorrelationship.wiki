@@ -26,7 +26,7 @@ Below that will be the chart that will be created based on the input. There will
 ## Technology
 
 Javascript for frontend 
-D3.js for graphs
+Chart.js for graphs
 Anime.js to animate webpage
 
 ## Timeline
@@ -34,7 +34,7 @@ Day 1: make proposal, research apis, start project on github
 
 Day 2: Set up apis, and test. Learn to make api calls without ajax
 
-Day 3: Learn to use d3.js for making visuals. 
+Day 3: Learn to use chart.js for making visuals. 
 
 Day 4: make landing page and show page.
 
