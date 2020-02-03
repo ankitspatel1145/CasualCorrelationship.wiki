@@ -13,9 +13,7 @@ The purpose of this site is to show people that you can correlate any 2 data set
 * User can choose the style in which the data is displayed
 * User can interact with the data on the graph and click for a source
 ## Design
-### Welcome page
 
-![Main page](https://i.imgur.com/TZHztVM.png)
 
 The site will be a simple 1 page layout with a nav bar on top that controls the data shown. It will have a random button to generate a random set of graphs. 
 Below that will be the chart that will be created based on the input. There will be different styles of charts available.
